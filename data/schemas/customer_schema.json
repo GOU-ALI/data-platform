@@ -1,0 +1,63 @@
+{
+  "name": "Customer Schema",
+  "version": "1.0",
+  "description": "Schema definition for customer data",
+  "fields": [
+    {
+      "name": "id",
+      "type": "integer",
+      "nullable": false,
+      "primary_key": true,
+      "description": "Unique customer identifier"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "nullable": false,
+      "max_length": 255,
+      "description": "Customer full name"
+    },
+    {
+      "name": "email",
+      "type": "string",
+      "nullable": false,
+      "format": "email",
+      "description": "Customer email address"
+    },
+    {
+      "name": "age",
+      "type": "integer",
+      "nullable": true,
+      "min": 0,
+      "max": 150,
+      "description": "Customer age in years"
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "nullable": true,
+      "max_length": 100,
+      "description": "Customer city"
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "nullable": true,
+      "max_length": 100,
+      "description": "Customer country"
+    },
+    {
+      "name": "registration_date",
+      "type": "date",
+      "nullable": false,
+      "description": "Date when customer registered"
+    },
+    {
+      "name": "is_active",
+      "type": "boolean",
+      "nullable": false,
+      "default": true,
+      "description": "Whether customer account is active"
+    }
+  ]
+}

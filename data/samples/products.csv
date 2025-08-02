@@ -1,0 +1,9 @@
+product_id,name,category,price,stock_quantity,supplier,description,last_updated
+1001,Laptop Pro,Electronics,1299.99,50,TechCorp,High-performance laptop for professionals,2024-01-10
+1002,Wireless Headphones,Electronics,199.99,150,AudioTech,Premium wireless headphones with noise cancellation,2024-01-12
+1003,Coffee Maker,Home & Kitchen,89.99,75,KitchenPro,Automatic drip coffee maker with timer,2024-01-08
+1004,Smartphone,Electronics,799.99,200,MobileTech,Latest smartphone with advanced camera,2024-01-15
+1005,Running Shoes,Sports,129.99,100,SportGear,Lightweight running shoes for athletes,2024-01-11
+1006,Desk Chair,Furniture,249.99,30,OfficeFurn,Ergonomic office chair with lumbar support,2024-01-09
+1007,Bluetooth Speaker,Electronics,79.99,120,AudioTech,Portable Bluetooth speaker with deep bass,2024-01-13
+1008,Cooking Pan Set,Home & Kitchen,159.99,60,KitchenPro,Non-stick cooking pan set with ceramic coating,2024-01-14

@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Database
+postgres/data/
+*.db
+
+# Temporary files
+data/temp/
+*/temp/
+tmp/
+
+# IDE
+.vscode/settings.local.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+
+# Docker
+.docker/
+docker-data/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# MinIO data
+minio_data/
+
+# Spark logs
+spark/logs/
+*.out
+
+# Test files
+test-results/

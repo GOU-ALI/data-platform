@@ -1,0 +1,35 @@
+{
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/*.log": true,
+    "**/data/temp": true,
+    "**/.git": false
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/data/temp": true,
+    "**/postgres/data": true
+  },
+  "docker.defaultRegistryPath": "localhost:5000",
+  "yaml.schemas": {
+    "https://raw.githubusercontent.com/compose-spec/compose-spec/master/schema/compose-spec.json": "docker-compose*.yml"
+  },
+  "python.defaultInterpreterPath": "/usr/bin/python3",
+  "sqltools.connections": [
+    {
+      "name": "Data Catalog DB",
+      "driver": "PostgreSQL",
+      "server": "localhost",
+      "port": 5432,
+      "database": "data_catalog",
+      "username": "catalog_user",
+      "password": "catalog_pass123"
+    }
+  ]
+}

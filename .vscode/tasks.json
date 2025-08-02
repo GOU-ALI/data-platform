@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Data Platform",
+      "type": "shell",
+      "command": "make start",
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Stop Data Platform",
+      "type": "shell",
+      "command": "make stop",
+      "group": "build"
+    },
+    {
+      "label": "Test API",
+      "type": "shell",
+      "command": "make test",
+      "group": "test"
+    },
+    {
+      "label": "View Logs",
+      "type": "shell",
+      "command": "make logs",
+      "group": "build"
+    },
+    {
+      "label": "Upload Sample Data",
+      "type": "shell",
+      "command": "make upload-sample",
+      "group": "build"
+    }
+  ]
+}

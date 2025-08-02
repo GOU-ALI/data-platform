@@ -1,0 +1,66 @@
+[
+  {
+    "order_id": 1001,
+    "customer_id": 1,
+    "product_name": "Laptop Pro",
+    "category": "Electronics",
+    "amount": 1299.99,
+    "currency": "USD",
+    "order_date": "2024-01-15T10:30:00Z",
+    "status": "completed",
+    "shipping_address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "country": "USA",
+      "postal_code": "10001"
+    }
+  },
+  {
+    "order_id": 1002,
+    "customer_id": 2,
+    "product_name": "Wireless Headphones",
+    "category": "Electronics",
+    "amount": 199.99,
+    "currency": "USD",
+    "order_date": "2024-01-16T14:22:00Z",
+    "status": "shipped",
+    "shipping_address": {
+      "street": "456 Oak Ave",
+      "city": "London",
+      "country": "UK",
+      "postal_code": "SW1A 1AA"
+    }
+  },
+  {
+    "order_id": 1003,
+    "customer_id": 1,
+    "product_name": "Coffee Maker",
+    "category": "Home & Kitchen",
+    "amount": 89.99,
+    "currency": "USD",
+    "order_date": "2024-01-17T09:15:00Z",
+    "status": "processing",
+    "shipping_address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "country": "USA",
+      "postal_code": "10001"
+    }
+  },
+  {
+    "order_id": 1004,
+    "customer_id": 3,
+    "product_name": "Smartphone",
+    "category": "Electronics",
+    "amount": 799.99,
+    "currency": "CAD",
+    "order_date": "2024-01-18T16:45:00Z",
+    "status": "completed",
+    "shipping_address": {
+      "street": "789 Maple Rd",
+      "city": "Toronto",
+      "country": "Canada",
+      "postal_code": "M5V 3A8"
+    }
+  }
+]

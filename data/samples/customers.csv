@@ -1,0 +1,11 @@
+id,name,email,age,city,country,registration_date,is_active
+1,John Doe,john.doe@email.com,30,New York,USA,2023-01-15,true
+2,Jane Smith,jane.smith@email.com,25,London,UK,2023-02-20,true
+3,Mike Johnson,mike.johnson@email.com,35,Toronto,Canada,2023-03-10,true
+4,Sarah Wilson,sarah.wilson@email.com,28,Sydney,Australia,2023-04-05,false
+5,David Brown,david.brown@email.com,42,Berlin,Germany,2023-05-12,true
+6,Emma Davis,emma.davis@email.com,31,Paris,France,2023-06-18,true
+7,Alex Chen,alex.chen@email.com,27,Tokyo,Japan,2023-07-22,true
+8,Maria Garcia,maria.garcia@email.com,33,Madrid,Spain,2023-08-14,false
+9,James Wilson,james.wilson@email.com,29,Chicago,USA,2023-09-09,true
+10,Lisa Anderson,lisa.anderson@email.com,26,Stockholm,Sweden,2023-10-05,true
